@@ -1,0 +1,13 @@
+# Локальные настройки подключения к базе
+/.env
+/.env.*
+!/.env.example
+
+# Виртуальное окружение Python
+/.venv/
+/venv/
+
+# Служебные файлы Python и macOS
+__pycache__/
+*.py[cod]
+.DS_Store
